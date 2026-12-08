@@ -1,0 +1,252 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>First Date Cafe — Coffee, Love &amp; Cozy Corners</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <img src="image.jpeg" alt="First Date Cafe Logo" class="brand-logo" />
+        <span>First Date Cafe</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#games">Couple Games</a></li>
+        <li><a href="#reserve">Reserve</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="container hero-content">
+      <img src="image.jpeg" alt="First Date Cafe two hearts logo" class="hero-logo" />
+      <p class="eyebrow">Two Hearts · One Table · Endless Conversations</p>
+      <h1>Where first sparks turn into <em>favorite memories.</em></h1>
+      <p class="hero-sub">
+        Crafted for first dates, warm lattes, shared desserts, and playful moments in Rajkot.
+      </p>
+      <div class="hero-actions">
+        <a href="#reserve" class="btn btn-primary">Reserve a Table</a>
+        <a href="#games" class="btn btn-outline">Play Couple Games</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div>
+        <p class="section-tag">About Us</p>
+        <h2>Made for two hearts from one origin.</h2>
+        <p>
+          First Date Cafe was built around a simple idea: great connections deserve a warm,
+          unhurried space. From soft candlelight and cozy two-person corners to shared
+          desserts and couple games, every detail helps break the ice naturally.
+        </p>
+      </div>
+      <div class="highlights">
+        <div class="highlight-card">
+          <h3>Cozy Two-Tops</h3>
+          <p>Intimate corner seating with soft lighting and warm music.</p>
+        </div>
+        <div class="highlight-card">
+          <h3>Curated Date Combos</h3>
+          <p>Two-person pairings of signature coffees and freshly baked desserts.</p>
+        </div>
+        <div class="highlight-card">
+          <h3>Couple Games on Every Table</h3>
+          <p>Icebreaker cards, mini Jenga, and board games to keep the conversation flowing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-warm" id="menu">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-tag">Our Menu</p>
+          <h2>Crafted to share.</h2>
+        </div>
+        <div class="filter-tabs" role="tablist" aria-label="Menu categories">
+          <button class="tab active" data-filter="all">All</button>
+          <button class="tab" data-filter="coffee">Coffee &amp; Drinks</button>
+          <button class="tab" data-filter="bites">Bites &amp; Desserts</button>
+          <button class="tab" data-filter="combos">Date Combos</button>
+        </div>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <article class="menu-card" data-category="coffee">
+          <div class="menu-top">
+            <h3>Rosewood Vanilla Latte</h3>
+            <span class="price">₹220</span>
+          </div>
+          <p>Double-shot espresso with steamed milk, Madagascar vanilla, and a hint of rose.</p>
+        </article>
+
+        <article class="menu-card" data-category="coffee">
+          <div class="menu-top">
+            <h3>Hazelnut Cold Brew</h3>
+            <span class="price">₹240</span>
+          </div>
+          <p>18-hour slow-steeped cold brew topped with roasted hazelnut cream.</p>
+        </article>
+
+        <article class="menu-card" data-category="coffee">
+          <div class="menu-top">
+            <h3>Classic Cappuccino</h3>
+            <span class="price">₹180</span>
+          </div>
+          <p>Rich espresso balanced with velvety micro-foam and cocoa dust.</p>
+        </article>
+
+        <article class="menu-card" data-category="bites">
+          <div class="menu-top">
+            <h3>Warm Chocolate Croissant</h3>
+            <span class="price">₹190</span>
+          </div>
+          <p>Flaky butter pastry filled with dark Belgian chocolate, served warm.</p>
+        </article>
+
+        <article class="menu-card" data-category="bites">
+          <div class="menu-top">
+            <h3>Pesto &amp; Mozzarella Panini</h3>
+            <span class="price">₹260</span>
+          </div>
+          <p>Grilled sourdough with house basil pesto, fresh mozzarella, and tomatoes.</p>
+        </article>
+
+        <article class="menu-card" data-category="bites">
+          <div class="menu-top">
+            <h3>Tiramisu Jar</h3>
+            <span class="price">₹250</span>
+          </div>
+          <p>Espresso-soaked sponge layered with whipped mascarpone and cocoa.</p>
+        </article>
+
+        <article class="menu-card" data-category="combos">
+          <div class="menu-top">
+            <h3>The First Date Combo</h3>
+            <span class="price">₹590</span>
+          </div>
+          <p>Any 2 signature coffees paired with 1 shared dessert and 1 savory bite.</p>
+        </article>
+
+        <article class="menu-card" data-category="combos">
+          <div class="menu-top">
+            <h3>Golden Hour Table for Two</h3>
+            <span class="price">₹480</span>
+          </div>
+          <p>2 iced brews or lattes with a warm butter croissant platter.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="games">
+    <div class="container">
+      <p class="section-tag">Couple Games</p>
+      <h2>Break the ice together.</h2>
+
+      <div class="games-grid">
+        <article class="game-card">
+          <h3>20 Questions Card Deck</h3>
+          <p>Fun, light-hearted prompts on your table to spark laughs and real stories.</p>
+        </article>
+        <article class="game-card">
+          <h3>Couple Jenga</h3>
+          <p>Classic wooden tower with playful dares written on select blocks.</p>
+        </article>
+        <article class="game-card">
+          <h3>Truth or Sip</h3>
+          <p>Answer a sweet question—or take a sip of your favorite latte.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-warm" id="reserve">
+    <div class="container reserve-grid">
+      <div>
+        <p class="section-tag">Table Booking</p>
+        <h2>Reserve your corner.</h2>
+        <p>
+          Planning a first date, anniversary coffee, or quiet catch-up? Book ahead and we’ll
+          keep a cozy table ready for two.
+        </p>
+      </div>
+
+      <form class="booking-form" id="bookingForm">
+        <div class="form-row">
+          <label for="guestName">Your Name</label>
+          <input type="text" id="guestName" required placeholder="e.g., Aarav Patel" />
+        </div>
+        <div class="form-split">
+          <div class="form-row">
+            <label for="visitDate">Date</label>
+            <input type="date" id="visitDate" required />
+          </div>
+          <div class="form-row">
+            <label for="visitTime">Time</label>
+            <input type="time" id="visitTime" required />
+          </div>
+        </div>
+        <div class="form-split">
+          <div class="form-row">
+            <label for="guests">Guests</label>
+            <select id="guests">
+              <option value="2">2 Guests (Corner Table)</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5+">5+ Guests</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" required placeholder="+91 90XXXXXXXX" />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Request Table</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <p class="section-tag light">Visit Us</p>
+        <h2>First Date Cafe</h2>
+        <p class="contact-lead">Open daily for coffee, couple games, and warm evenings.</p>
+      </div>
+      <div class="contact-details">
+        <p class="address-joke"><strong>Location:</strong> In your heart 😉 (just kidding!)</p>
+        <p><strong>Address:</strong> New 150ft Ring Road, Rajkot, Gujarat</p>
+        <p><strong>Phone:</strong> <a href="tel:9045396995">9045396995</a></p>
+        <p><strong>Email:</strong> <a href="mailto:crush@firstdatecafe.com">crush@firstdatecafe.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 First Date Cafe · Rajkot, Gujarat</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
